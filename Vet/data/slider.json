@@ -1,0 +1,88 @@
+[
+  {
+    "name": "image1.jpg",
+    "image": "./assets/pictures/image1.jpg",
+    "alt": "image1"
+  },
+  {
+    "name": "image2.jpg",
+    "image": "./assets/pictures/image2.jpg",
+    "alt": "image2"
+  },
+  {
+    "name": "image3.jpg",
+    "image": "./assets/pictures/image3.jpg",
+    "alt": "image3"
+  },
+  {
+    "name": "image4.jpg",
+    "image": "./assets/pictures/image4.jpg",
+    "alt": "image4"
+  },
+  {
+    "name": "image5.jpg",
+    "image": "./assets/pictures/image5.jpg",
+    "alt": "image5"
+  },
+  {
+    "name": "image6.jpg",
+    "image": "./assets/pictures/image6.jpg",
+    "alt": "image6"
+  },
+  {
+    "name": "image7.jpg",
+    "image": "./assets/pictures/image7.jpg",
+    "alt": "image7"
+  },
+  {
+    "name": "image8.jpg",
+    "image": "./assets/pictures/image8.jpg",
+    "alt": "image8"
+  },
+  {
+    "name": "image9.jpg",
+    "image": "./assets/pictures/image9.jpg",
+    "alt": "image9"
+  },
+  {
+    "name": "image10.jpg",
+    "image": "./assets/pictures/image10.jpg",
+    "alt": "image10"
+  },
+  {
+    "name": "image11.jpg",
+    "image": "./assets/pictures/image11.jpg",
+    "alt": "image11"
+  },
+  {
+    "name": "image12.jpg",
+    "image": "./assets/pictures/image12.jpg",
+    "alt": "image12"
+  },
+  {
+    "name": "image13.jpg",
+    "image": "./assets/pictures/image13.jpg",
+    "alt": "image13"
+  },
+  {
+    "name": "image14.jpg",
+    "image": "./assets/pictures/image14.jpg",
+    "alt": "image14"
+  },
+  {
+    "name": "image15.jpg",
+    "image": "./assets/pictures/image15.jpg",
+    "alt": "image15"
+  },
+  {
+    "name": "image16.jpg",
+    "image": "./assets/pictures/image16.jpg",
+    "alt": "image16"
+  },
+  {
+    "name": "image17.jpg",
+    "image": "./assets/pictures/image17.jpg",
+    "alt": "image17"
+  }
+]
+
