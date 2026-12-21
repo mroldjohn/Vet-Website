@@ -24,9 +24,9 @@ export async function Header() {
     const info = Array.isArray(records) ? records[0] : records;
 
     topBar.innerHTML = `
-      <div class="top-bar__inner flex-sb m-0auto">
+      <div class="top-bar__inner">
         <span>${info.schedule}</span>
-        <div class="top-bar__links flexrow gap-10">
+        <div class="top-bar__links">
           <a href="mailto:${info.email}">✉ ${info.email}</a>
           <a href="${info.Facebook}" class="social-mark" aria-label="Facebook">f</a>
           <a href="${info.Instagram}" class="social-mark" aria-label="Instagram">◎</a>
@@ -38,15 +38,16 @@ export async function Header() {
   }
   topBarContainer.appendChild(topBar);
   const navRow = document.createElement("div");
-  navRow.classList.add("nav-row","flex-sb","m-0auto");
+  navRow.classList.add("nav-row");
 
   const logo = document.createElement("a");
   logo.classList.add("logo");
   logo.href = "./index.html";
   logo.textContent = "LOGO PH";
-  logo.setAttribute("aria-label", " Vet In The City veterinary clinic");
+  logo.setAttribute("aria-label", "Veterinary clinic home");
+
   const nav = document.createElement("nav");
-  nav.classList.add("nav-links","flexrow","gap-10");
+  nav.classList.add("nav-links");
   nav.setAttribute("aria-label", "Main navigation");
 
   try {

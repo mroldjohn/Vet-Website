@@ -1,0 +1,33 @@
+[
+    {
+        "logoURL":"./assets/logo/logo.jpg",
+        "schedule":["Monday, Tuesday & Thursday: 11:00-14:00 & 18:00-20:30","Wednesday & Friday 10:00-14:00","For Emergencies(including Saturday & Sunday): 2310 285 511"],
+        "email":"haddadinvet@gmail.com",
+        "Facebook":"https://www.facebook.com/people/%CE%9A%CF%84%CE%B7%CE%BD%CE%B9%CE%B1%CF%84%CF%81%CE%B5%CE%AF%CE%BF-Vet-In-The-City/100088429802547/",
+        "Instagram":"https://www.instagram.com/vetinthecity.skg/",
+        "blocks": [{
+            "title": "NAME PH & Vet In The City veterinary clini",
+            "text": "Friendly veterinary care for your pets.",
+            "backgroundColor": "#623d3e"
+            },
+            {
+            "title": "OUR SERVICES",
+            "items": ["Service 1", "Service 2", "Service 3"],
+            "linkText": "More services",
+            "linkUrl": "./pages/services.html",
+            "backgroundColor": "#285a32"
+            },
+            {
+            "title": "WORKING HOURS",
+            "items": ["Monday, Tuesday & Thursday: 11:00-14:00 & 18:00-20:30","Wednesday & Friday: 10:00-14:00","For Emergencies(including Saturday & Sunday): 2310 285 511"],
+            "backgroundColor": "#8a641c",
+            "workingHours": "Working Hours"
+        
+        }
+        ],
+        "address": "Yπoλoχαγού Tσαπέλα 2",
+        "phone": "+30 2310 285 511",
+        "copyright": "COPYRIGHT Vet In The City veterinary clinic 2026"
+
+    }
+]

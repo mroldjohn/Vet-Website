@@ -1,11 +1,11 @@
 [
     {
-        "schedule":["Monday, Tuesday & Thursday: 11:00-14:00 & 18:00-20:30","Wednesday & Friday 10:00-14:00","For Emergencies(including Saturday & Sunday): 2310 285 511"],
-        "email":"haddadinvet@gmail.com",
-        "Facebook":"https://www.facebook.com/people/%CE%9A%CF%84%CE%B7%CE%BD%CE%B9%CE%B1%CF%84%CF%81%CE%B5%CE%AF%CE%BF-Vet-In-The-City/100088429802547/",
-        "Instagram":"https://www.instagram.com/vetinthecity.skg/",
+        "schedule":"Mon-Fri: 10:00 - 20:00",
+        "email":"clinic@example.com",
+        "Facebook":"/facebook/example.com",
+        "Instagram":"/instagram.example.com",
         "blocks": [{
-            "title": "NAME PH & Vet In The City veterinary clini",
+            "title": "LOGO & NAME PH",
             "text": "Friendly veterinary care for your pets.",
             "backgroundColor": "#623d3e"
             },
@@ -16,17 +16,15 @@
             "linkUrl": "./pages/services.html",
             "backgroundColor": "#285a32"
             },
-            {
-            "title": "WORKING HOURS",
-            "items": ["Monday, Tuesday & Thursday: 11:00-14:00 & 18:00-20:30","Wednesday & Friday: 10:00-14:00","For Emergencies(including Saturday & Sunday): 2310 285 511"],
-            "backgroundColor": "#8a641c",
-            "workingHours": "Working Hours"
-        
+        {
+        "title": "WORKING HOURS",
+        "items": ["MON - FRI: 10:00 TO 18:00", "SAT - SUN: CLOSED"],
+        "backgroundColor": "#8a641c"
         }
         ],
-        "address": "Yπoλoχαγού Tσαπέλα 2",
-        "phone": "+30 2310 285 511",
-        "copyright": "COPYRIGHT Vet In The City veterinary clinic 2026"
+        "address": "Your clinic address",
+        "phone": "+30 000 000 0000",
+        "copyright": "COPYRIGHT BY YOUR CLINIC 2026"
 
     }
 ]
