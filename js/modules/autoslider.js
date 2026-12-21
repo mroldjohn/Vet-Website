@@ -56,6 +56,7 @@ export async function AutoSlider(seconds){
             dot.classList.toggle("active", i === index);
             dot.setAttribute("aria-current", String(i === index));
         });
+        
     }
 
     showSlide(0);
