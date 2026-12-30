@@ -5,7 +5,7 @@ export function HomePage(){
         console.error("No home page found");
         return;
     }
-    homepageContainer.classList.add("home-page");
+    homepageContainer.classList.add("page");
 
 // Hero
     const heroSection=document.createElement("div");
@@ -15,9 +15,9 @@ export function HomePage(){
     heroSection.appendChild(image);
     homepageContainer.appendChild(heroSection);
 
-// autoslider
-    const autoaliderContainer=document.createElement("div");
-    autoaliderContainer.id="auto-slider";
-    homepageContainer.appendChild(autoaliderContainer);
-    AutoSlider(4000);
+// // autoslider
+//     const autoaliderContainer=document.createElement("div");
+//     autoaliderContainer.id="auto-slider";
+//     homepageContainer.appendChild(autoaliderContainer);
+//     AutoSlider(4000);
 }

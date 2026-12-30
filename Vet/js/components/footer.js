@@ -22,11 +22,11 @@ export async function Footer() {
 
 
     const blocksRow = document.createElement("div");
-    blocksRow.classList.add("footer-blocks");
+    blocksRow.classList.add("footer-blocks","dgrid");
 
     info.blocks.forEach((block) => {
       const section = document.createElement("section");
-      section.classList.add("footer-block");
+      section.classList.add("footer-block","p-20");
       section.style.backgroundColor = block.backgroundColor;
       const heading = document.createElement("h2");
       heading.textContent = block.title;
@@ -62,7 +62,7 @@ export async function Footer() {
     });
 
     const contactRow = document.createElement("div");
-    contactRow.classList.add("footer-contact");
+    contactRow.classList.add("footer-contact","flex-sb");
 
     const address = document.createElement("span");
     address.textContent = info.address;

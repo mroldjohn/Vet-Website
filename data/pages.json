@@ -1,14 +1,14 @@
 [
-    {"title":"Αρχική",
+    {"title":"Home Page",
     "url":"/index.html",
     "slug":"home-page"},
-    {"title":"Σχετικά με εμάς",
+    {"title":"About us",
     "url":"about.html",
     "slug":"about-page"},
-    {"title":"Επικοινωνία",
+    {"title":"Contact us",
     "url":"contact.html",
     "slug":"contact-page"},
-    {"title":"Υπηρεσίες",
+    {"title":"Services",
     "url":"services.html",
     "slug":"services-page"}
 ]

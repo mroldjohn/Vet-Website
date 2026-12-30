@@ -14,7 +14,7 @@
             "title": "OUR SERVICES",
             "items": ["Service 1", "Service 2", "Service 3"],
             "linkText": "More services",
-            "linkUrl": "./pages/services.html",
+            "linkUrl": "./services.html",
             "backgroundColor": "#285a32"
             },
             {
