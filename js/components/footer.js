@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 export async function Footer() {
   const footerContainer = document.getElementById("footer");
 
@@ -84,7 +83,7 @@ export async function Footer() {
   } catch (error) {
     console.error("Could not display footer information.", error);
   }
-=======
+}
 export async function Footer() {
   const footerContainer = document.getElementById("footer");
 
@@ -170,5 +169,4 @@ export async function Footer() {
   } catch (error) {
     console.error("Could not display footer information.", error);
   }
->>>>>>> 5c5ee8e6da83f21de9a0be77c50b8a0d760bde23
 }

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 export async function AutoSlider(seconds){
     const container=document.getElementById("auto-slider");
     if(!container){
@@ -72,7 +71,7 @@ export async function AutoSlider(seconds){
     }catch(error){
         console.error("Couldn't display slider");
     }
-=======
+}
 export async function AutoSlider(seconds){
     const container=document.getElementById("auto-slider");
     if(!container){
@@ -146,5 +145,4 @@ export async function AutoSlider(seconds){
     }catch(error){
         console.error("Couldn't display slider");
     }
->>>>>>> 5c5ee8e6da83f21de9a0be77c50b8a0d760bde23
 }
